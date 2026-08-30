@@ -16,12 +16,12 @@
       },
       "Google.Apis.YouTube.v3": {
         "type": "Direct",
-        "requested": "[1.74.0.4162, )",
-        "resolved": "1.74.0.4162",
-        "contentHash": "kkLd7PTLmBvKFVeIroK01vGTixbK4J9iqt+hu0GHX2MIFfoh+O+vjC0CNAyn2WwH10YRjA3swZfv4C5QFbNjXw==",
+        "requested": "[1.76.0.4249, )",
+        "resolved": "1.76.0.4249",
+        "contentHash": "wTOZxKrzi8vaWY6s8NzDarogdt7Tu0B7bmKaiAotqd6KNevniHkw2vT3x5er9W9TWz4e6wOAI669NiRjncvOjA==",
         "dependencies": {
-          "Google.Apis": "1.74.0",
-          "Google.Apis.Auth": "1.74.0"
+          "Google.Apis": "1.76.0",
+          "Google.Apis.Auth": "1.76.0"
         }
       },
       "Newtonsoft.Json": {
@@ -49,26 +49,26 @@
       },
       "Google.Apis": {
         "type": "Transitive",
-        "resolved": "1.74.0",
-        "contentHash": "Z6hSkmRD6V8/raSBqn/EsPpNop6suaLaGE9DbSY3yRE5G47l4zYqrJgapcLARk2Z3TsQUDmWz+w/tob3wuVt3g==",
+        "resolved": "1.76.0",
+        "contentHash": "sIhJW2vT1cXE/yUFp1q1Mv7EUgbGu2uMIcqqv+BgElRdGQApxiYpZ/jG6hFkQB8/AG9kGurJOzLOM9PZ++GEtA==",
         "dependencies": {
-          "Google.Apis.Core": "1.74.0"
+          "Google.Apis.Core": "1.76.0"
         }
       },
       "Google.Apis.Auth": {
         "type": "Transitive",
-        "resolved": "1.74.0",
-        "contentHash": "43H4foh3zfWgboK8QnJjIfPQuBiS794TxqQLDfeE3erQSluKmEN0qeDuwxLTpSr9Mtwj76S4LWxPneuSbC6fNg==",
+        "resolved": "1.76.0",
+        "contentHash": "WzRCykQ0OApOEFdUYYBJ6riIxs+xk635s0KsGb83zJcABa66DCgaAXiWZuZjSqnwA3hjm7u8mmzR4EUHpJ1UfQ==",
         "dependencies": {
-          "Google.Apis": "1.74.0",
-          "Google.Apis.Core": "1.74.0",
+          "Google.Apis": "1.76.0",
+          "Google.Apis.Core": "1.76.0",
           "System.Management": "7.0.2"
         }
       },
       "Google.Apis.Core": {
         "type": "Transitive",
-        "resolved": "1.74.0",
-        "contentHash": "gWOIiks6yo2TRliIyy10V18BJOO2BfUSPJFiTW6Tfap4tm3hFj7nvYU3XIfwzAxwoIy6nsBoqVDt9iBDSXrvYQ==",
+        "resolved": "1.76.0",
+        "contentHash": "P2nFbC0SsnUe8sGjhpCLs6CHIWFzURgUS2M9l9aUV1vJjVXpesRbegEYZS/dLKehcgx8twDP7xA5OMGygMD55g==",
         "dependencies": {
           "Newtonsoft.Json": "13.0.4"
         }
